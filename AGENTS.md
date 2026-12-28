@@ -17,5 +17,6 @@ Use Node 24 LTS and npm. `make install`, `make dev`, `make ci`, and `npm run tes
 - Approve new dependencies explicitly; do not weaken checks or bypass hooks.
 - Update relevant documentation and add an ADR for architecture decisions.
 - Run checks and local code review before claiming completion; report gaps.
+- Use short-lived branches from updated `main`, Conventional Commit PR titles, and squash merging after required CI and review. Start new work from fresh `main`; respect repository-admin-configured merged head cleanup.
 - Do not commit or push unless asked. Never stage/commit/push on `main`, `master`, or `dev`.
 - Terraform owns deployment resources. This template builds assets and does not deploy them.
